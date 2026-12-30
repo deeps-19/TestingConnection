@@ -1,0 +1,440 @@
+{
+  "ledgers": [
+    {
+      "id": "c0ab231a-1484-4f3e-995a-f3c4cbf960a4",
+      "revision": 1,
+      "name": "Testing locally API",
+      "alias": "",
+      "group": "Sundry Creditors",
+      "mailingName": "Testing locally API",
+      "address": "pune",
+      "country": "India",
+      "state": "",
+      "pincode": "",
+      "contactPerson": "",
+      "mobile": "",
+      "email": "",
+      "pan": "",
+      "openingBalance": "0.00",
+      "openingType": "Cr",
+      "billByBill": true,
+      "creditDays": "",
+      "checkCreditDays": false,
+      "registrationType": "Unregistered/Consumer",
+      "gstin": "",
+      "status": "synced",
+      "error": "",
+      "createdAt": "2026-12-30T10:49:07.044Z",
+      "syncedAt": "2026-12-30T10:49:10.884Z"
+    }
+  ],
+  "tally": {
+    "companyName": "Airgital",
+    "booksFrom": "20250401",
+    "uploadedAt": "2026-12-30T10:52:55.662Z",
+    "ledgers": [
+      {
+        "name": "ABC",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000d1",
+        "openingBalance": "-1000.00"
+      },
+      {
+        "name": "ABCD",
+        "parent": "Sundry Creditors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000d9",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Ambuja Cement Private Limited",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000f7",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "AMBUJA CEMENT PUNE PLANT",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000f3",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Ambuja Pune Plant",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000f0",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Arsa",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000f8",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Arsa Management",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000e3",
+        "openingBalance": "-25.00"
+      },
+      {
+        "name": "A Square Land Developemt",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000e5",
+        "openingBalance": "-16120.00"
+      },
+      {
+        "name": "aweqw",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000101",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Buillding",
+        "parent": "Fixed Assets",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000cf",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Cash",
+        "parent": "Cash-in-Hand",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-0000001f",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "CGST",
+        "parent": "Duties & Taxes",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000e9",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "CRM Sales",
+        "parent": "Sales Accounts",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000f2",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "D",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000d4",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Deccan Water Treatment Pvt Ltd",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000102",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Deepali",
+        "parent": "Sundry Creditors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000d8",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Google",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000110",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "J",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000d6",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Jhgjkm",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000d7",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "jhkjh",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000103",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "ledger testing",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000114",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Mr Sumit",
+        "parent": "Cash-in-Hand",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000d0",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Neel",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000e7",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Output CGST 14%",
+        "parent": "Direct Expenses",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-0000010e",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Output CGST 9%",
+        "parent": "Duties & Taxes",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000ed",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Output SGST 14%",
+        "parent": "Direct Expenses",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-0000010f",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Output SGST 9%",
+        "parent": "Duties & Taxes",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000ee",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Profit & Loss A/c",
+        "parent": "Primary",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-0000001e",
+        "openingBalance": "13145.00"
+      },
+      {
+        "name": "Pur",
+        "parent": "Purchase Accounts",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000e0",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Purchase",
+        "parent": "Purchase Accounts",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000dd",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Purchase A/c",
+        "parent": "Purchase Accounts",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000da",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Purchase Ciement",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000d5",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Round Off",
+        "parent": "Indirect Expenses",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000fd",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Sales",
+        "parent": "Sales Accounts",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-0000010a",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Sales A/c",
+        "parent": "Sales Accounts",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000e4",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "sdfwwe",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000eb",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "SGST",
+        "parent": "Duties & Taxes",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000ea",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Shree Trader",
+        "parent": "Sundry Creditors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000df",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "test gst4",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000113",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Testing locally API",
+        "parent": "Sundry Creditors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000115",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "testin gst2",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000111",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "TestingTally",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000f6",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "tseting gst 3",
+        "parent": "Sundry Debtors",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000112",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Union",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000fa",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Union bank",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000f9",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "wee",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000108",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "Xyz",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-000000ce",
+        "openingBalance": "0.00"
+      },
+      {
+        "name": "XYZ Party",
+        "parent": "Capital Account",
+        "guid": "e4bff212-f722-4649-b301-8f1354493d45-00000109",
+        "openingBalance": "0.00"
+      }
+    ],
+    "groups": [
+      {
+        "name": "Bank Accounts",
+        "parent": "Current Assets"
+      },
+      {
+        "name": "Bank OD A/c",
+        "parent": "Loans (Liability)"
+      },
+      {
+        "name": "Branch / Divisions",
+        "parent": "Primary"
+      },
+      {
+        "name": "Capital Account",
+        "parent": "Primary"
+      },
+      {
+        "name": "Cash-in-Hand",
+        "parent": "Current Assets"
+      },
+      {
+        "name": "Current Assets",
+        "parent": "Primary"
+      },
+      {
+        "name": "Current Liabilities",
+        "parent": "Primary"
+      },
+      {
+        "name": "Deposits (Asset)",
+        "parent": "Current Assets"
+      },
+      {
+        "name": "Direct Expenses",
+        "parent": "Primary"
+      },
+      {
+        "name": "Direct Incomes",
+        "parent": "Primary"
+      },
+      {
+        "name": "Duties & Taxes",
+        "parent": "Current Liabilities"
+      },
+      {
+        "name": "Fixed Assets",
+        "parent": "Primary"
+      },
+      {
+        "name": "Indirect Expenses",
+        "parent": "Primary"
+      },
+      {
+        "name": "Indirect Incomes",
+        "parent": "Primary"
+      },
+      {
+        "name": "Investments",
+        "parent": "Primary"
+      },
+      {
+        "name": "Loans & Advances (Asset)",
+        "parent": "Current Assets"
+      },
+      {
+        "name": "Loans (Liability)",
+        "parent": "Primary"
+      },
+      {
+        "name": "Misc. Expenses (ASSET)",
+        "parent": "Primary"
+      },
+      {
+        "name": "Provisions",
+        "parent": "Current Liabilities"
+      },
+      {
+        "name": "Purchase Accounts",
+        "parent": "Primary"
+      },
+      {
+        "name": "Reserves & Surplus",
+        "parent": "Capital Account"
+      },
+      {
+        "name": "Sales Accounts",
+        "parent": "Primary"
+      },
+      {
+        "name": "Secured Loans",
+        "parent": "Loans (Liability)"
+      },
+      {
+        "name": "Stock-in-Hand",
+        "parent": "Current Assets"
+      },
+      {
+        "name": "Sundry Creditors",
+        "parent": "Current Liabilities"
+      },
+      {
+        "name": "Sundry Debtors",
+        "parent": "Current Assets"
+      },
+      {
+        "name": "Suspense A/c",
+        "parent": "Primary"
+      },
+      {
+        "name": "Unsecured Loans",
+        "parent": "Loans (Liability)"
+      }
+    ]
+  }
+}
